@@ -7,7 +7,7 @@
 Personal portfolio, peer-reviewed research index, and open-source software hub for **Mehdi Fanai, MD**.
 
 - **Live Site:** [mehdifanai.github.io](https://mehdifanai.github.io/)
-- **Flagship Project:** [blood-acp](https://github.com/mehdifanai/blood-acp) — live 196 KiB Blood-compiled WASM playground on [Cloudflare Pages](https://blood-acp.pages.dev/) and [GitHub Pages](https://mehdifanai.github.io/blood-acp/)
+- **Flagship Project:** [blood-acp](https://github.com/mehdifanai/blood-acp) (`v0.4.0`) — pure-Blood ACP v1 SDK with compile-time effect capability sandboxing and a `41.4 KiB` Brotli (`0`-import) live WASM playground on [Cloudflare Pages](https://blood-acp.pages.dev/) and [GitHub Pages](https://mehdifanai.github.io/blood-acp/)
 - **Profiles:** [GitHub](https://github.com/mehdifanai) · [X (@drmehdifanai)](https://x.com/drmehdifanai) · [Google Scholar](https://scholar.google.com/citations?user=ZflLUcwAAAAJ&hl=en)
 
 ## Site Preview
