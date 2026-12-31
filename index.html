@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mehdi Fanai, MD — Neurology, Diagnostic Safety &amp; Open Source</title>
+  <meta name="description" content="Movement disorders neurologist building open-source agent protocols, diagnostic safety tools, and clinical AI research." />
+  <meta property="og:title" content="Mehdi Fanai, MD" />
+  <meta property="og:description" content="Movement disorders neurologist · Diagnostic safety research · Open-source systems." />
+  <meta property="og:image" content="https://mehdifanai.github.io/og-card.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="page">
+    <header class="header">
+      <div class="header-top">
+        <h1>Mehdi Fanai, MD</h1>
+        <button id="theme-toggle" class="btn-ghost" type="button" aria-label="Toggle color theme">Light</button>
+      </div>
+      <p class="subtitle">Movement disorders neurologist · Diagnostic safety &amp; neuro-AI research · Open-source systems</p>
+      <nav class="links" aria-label="Profiles">
+        <a href="https://github.com/mehdifanai" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://x.com/drmehdifanai" target="_blank" rel="noopener">X (@drmehdifanai)</a>
+        <a href="https://scholar.google.com/citations?user=ZflLUcwAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
+        <a href="https://www.researchgate.net/profile/Mehdi-Fanai-2" target="_blank" rel="noopener">ResearchGate</a>
+        <a href="https://providers.chihealth.com/p/mehdi-fanai-md-1134709710?skipPrescreen=true" target="_blank" rel="noopener">Clinical Profile</a>
+      </nav>
+    </header>
+
+    <section class="block" aria-labelledby="oss-heading">
+      <h2 id="oss-heading">Open-Source Software</h2>
+      <ul class="list">
+        <li>
+          <div class="item-head">
+            <a href="https://github.com/mehdifanai/blood-acp" target="_blank" rel="noopener">blood-acp</a>
+            <span class="tag">Blood · WASM · MIT</span>
+          </div>
+          <p>Agent Client Protocol (ACP v1) SDK in pure Blood with <code>camelCase</code> JSON-RPC 2.0 NDJSON framing, algebraic-effect <code>Transport</code> layers, and a <a href="https://mehdifanai.github.io/blood-acp/" target="_blank" rel="noopener">live 204 KB browser WASM playground</a>.</p>
+        </li>
+        <li>
+          <div class="item-head">
+            <a href="https://github.com/mehdifanai/MedAlyser" target="_blank" rel="noopener">MedAlyser</a>
+            <span class="tag">Android · Audio</span>
+          </div>
+          <p>Open-source digital stethoscope prototype for mobile clinical audio capture and exploration.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="block" aria-labelledby="pub-heading">
+      <h2 id="pub-heading">Selected Peer-Reviewed Research</h2>
+      <ul class="list">
+        <li>
+          <div class="item-head">
+            <a href="https://pubmed.ncbi.nlm.nih.gov/37460118/" target="_blank" rel="noopener">Burden of serious harms from diagnostic error in the USA</a>
+            <span class="tag">BMJ Q&amp;S · 2024</span>
+          </div>
+          <p>Newman-Toker DE, …, Fanai M, et al. Quantitative national synthesis of serious misdiagnosis-related harms (PMID 37460118).</p>
+        </li>
+        <li>
+          <div class="item-head">
+            <a href="https://pubmed.ncbi.nlm.nih.gov/33675203/" target="_blank" rel="noopener">Real-world virtual patient simulation for diagnostic deliberate practice</a>
+            <span class="tag">Diagnosis · 2021</span>
+          </div>
+          <p>Kotwal S, Fanai M, et al. Prospective quasi-experimental study at the Johns Hopkins Center for Diagnostic Excellence (PMID 33675203).</p>
+        </li>
+        <li>
+          <div class="item-head">
+            <a href="https://pubmed.ncbi.nlm.nih.gov/29550767/" target="_blank" rel="noopener">Diagnostic performance dashboards: tracking diagnostic errors using big data</a>
+            <span class="tag">BMJ Q&amp;S · 2018</span>
+          </div>
+          <p>Mane KK, …, Fanai M, et al. Informatics framework for diagnostic safety measurement (PMID 29550767).</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="block" aria-labelledby="bg-heading">
+      <h2 id="bg-heading">Background</h2>
+      <p class="bio">
+        Practicing movement disorders neurologist (CHI Health, Omaha). Previous research and postgraduate training include the Johns Hopkins Armstrong Institute Center for Diagnostic Excellence, fellowship at Beth Israel Deaconess Medical Center (Boston), and residency at Saint Louis University School of Medicine.
+      </p>
+    </section>
+
+    <footer class="footer">
+      <p>Views, research commentary, and open-source code shared here are strictly my own and do not represent any employer or affiliated institution. Nothing on this site constitutes medical advice, diagnosis, or treatment.</p>
+    </footer>
+  </main>
+  <script>
+    const btn = document.getElementById("theme-toggle");
+    btn.addEventListener("click", () => {
+      const root = document.documentElement;
+      const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      root.setAttribute("data-theme", next);
+      btn.textContent = next === "dark" ? "Light" : "Dark";
+    });
+  </script>
+</body>
+</html>
