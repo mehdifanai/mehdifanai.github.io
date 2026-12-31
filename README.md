@@ -7,13 +7,13 @@
 Personal portfolio, peer-reviewed research index, and open-source software hub for **Mehdi Fanai, MD**.
 
 - **Live Site:** [mehdifanai.github.io](https://mehdifanai.github.io/)
-- **Pure-Blood `0.0.28` Ecosystem (10 Repos · 30 Engines · MIT, all `0`-import browser WASM):**
-  27 zero-capability (`caps: []`) libraries (3 standalone `v0.9.0` engines + 24 suite packages across 4 `v0.1.0` workspaces) and 3 capability-scoped `v0.9.0` protocol SDKs. All compiled `.wasm` modules run client-side with zero host imports.
+- **Pure-Blood `0.0.28` Ecosystem (10 Repos · 30 Engines · MIT, all `0`-import browser WASM, HOL Blood Scan Grade A):**
+  27 zero-capability (`caps: []`) libraries (3 standalone `v0.9.1` engines + 24 suite packages across 4 `v0.1.0`–`v0.1.1` workspaces) and 3 capability-scoped `v0.9.1` protocol SDKs. All compiled `.wasm` modules are built fresh from source in CI/Pages/Releases (zero committed binaries) and run client-side with zero host imports.
 - **Profiles:** [GitHub](https://github.com/mehdifanai) · [X (@drmehdifanai)](https://x.com/drmehdifanai) · [Google Scholar](https://scholar.google.com/citations?user=ZflLUcwAAAAJ&hl=en)
 
 ## Pure-Blood Ecosystem (10 Repos · 30 Engines)
 
-### Standalone Flagships (`v0.9.0` · 6 Repos)
+### Standalone Flagships (`v0.9.1` · 6 Repos · HOL Grade A)
 
 | Repository | WASM (Brotli) | Capabilities | Summary | Live / Release | Blood Scan |
 | --- | --- | --- | --- | --- | --- |
@@ -24,12 +24,12 @@ Personal portfolio, peer-reviewed research index, and open-source software hub f
 | [blood-fhir](https://github.com/mehdifanai/blood-fhir) | `110.6 KiB` | `caps: []` | HL7 FHIR R4 validator & HIPAA Safe Harbor engine | [Edge](https://blood-fhir.pages.dev/) · [Pages](https://mehdifanai.github.io/blood-fhir/) | [![Blood Scan](https://github.com/mehdifanai/blood-fhir/actions/workflows/blood-scan.yml/badge.svg?branch=main)](https://github.com/mehdifanai/blood-fhir/actions/workflows/blood-scan.yml) |
 | [blood-edf](https://github.com/mehdifanai/blood-edf) | `38.6 KiB` | `caps: []` | EDF/EDF+/BDF-24 parser & Welch PSD engine | [Edge](https://blood-edf.pages.dev/) · [Pages](https://mehdifanai.github.io/blood-edf/) | [![Blood Scan](https://github.com/mehdifanai/blood-edf/actions/workflows/blood-scan.yml/badge.svg?branch=main)](https://github.com/mehdifanai/blood-edf/actions/workflows/blood-scan.yml) |
 
-### Multi-Package Workspace Suites (`v0.1.0` · 4 Repos · 24 `caps: []` Packages)
+### Multi-Package Workspace Suites (`v0.1.0`–`v0.1.1` · 4 Repos · 24 `caps: []` Packages · HOL Grade A)
 
 | Repository | WASM (Brotli) | Packages (`caps: []`) | Live / Release | Blood Scan |
 | --- | --- | --- | --- | --- |
 | [blood-agent-suite](https://github.com/mehdifanai/blood-agent-suite) | `125.2 KiB` | `blood_dap`, `blood_agui`, `blood_ucan`, `blood_statechart`, `blood_intoto`, `blood_agent_mesh` | [Studio](https://mehdifanai.github.io/blood-agent-suite/) · [v0.1.0](https://github.com/mehdifanai/blood-agent-suite/releases/tag/v0.1.0) | [![Blood Scan](https://github.com/mehdifanai/blood-agent-suite/actions/workflows/blood-scan.yml/badge.svg?branch=main)](https://github.com/mehdifanai/blood-agent-suite/actions/workflows/blood-scan.yml) |
-| [blood-dev-engines](https://github.com/mehdifanai/blood-dev-engines) | `112.4 KiB` | `blood_dagre`, `blood_gha`, `blood_redos`, `blood_pubgrub`, `blood_wasm_audit`, `blood_doctor` | [Studio](https://mehdifanai.github.io/blood-dev-engines/) · [v0.1.0](https://github.com/mehdifanai/blood-dev-engines/releases/tag/v0.1.0) | [![Blood Scan](https://github.com/mehdifanai/blood-dev-engines/actions/workflows/blood-scan.yml/badge.svg?branch=main)](https://github.com/mehdifanai/blood-dev-engines/actions/workflows/blood-scan.yml) |
+| [blood-dev-engines](https://github.com/mehdifanai/blood-dev-engines) | `114.0 KiB` | `blood_dagre`, `blood_gha`, `blood_redos`, `blood_pubgrub`, `blood_wasm_audit`, `blood_doctor` | [Studio](https://mehdifanai.github.io/blood-dev-engines/) · [v0.1.1](https://github.com/mehdifanai/blood-dev-engines/releases/tag/v0.1.1) | [![Blood Scan](https://github.com/mehdifanai/blood-dev-engines/actions/workflows/blood-scan.yml/badge.svg?branch=main)](https://github.com/mehdifanai/blood-dev-engines/actions/workflows/blood-scan.yml) |
 | [blood-biosignals](https://github.com/mehdifanai/blood-biosignals) | `119.9 KiB` | `blood_sdc`, `blood_biostat`, `blood_bids`, `blood_wfdb`, `blood_xdf`, `blood_c3d` | [Studio](https://mehdifanai.github.io/blood-biosignals/) · [v0.1.0](https://github.com/mehdifanai/blood-biosignals/releases/tag/v0.1.0) | [![Blood Scan](https://github.com/mehdifanai/blood-biosignals/actions/workflows/blood-scan.yml/badge.svg?branch=main)](https://github.com/mehdifanai/blood-biosignals/actions/workflows/blood-scan.yml) |
 | [blood-science-kit](https://github.com/mehdifanai/blood-science-kit) | `130.4 KiB` | `blood_mol`, `blood_hgvs`, `blood_cdisc`, `blood_csl`, `blood_mavlink`, `blood_medunits` | [Studio](https://mehdifanai.github.io/blood-science-kit/) · [v0.1.0](https://github.com/mehdifanai/blood-science-kit/releases/tag/v0.1.0) | [![Blood Scan](https://github.com/mehdifanai/blood-science-kit/actions/workflows/blood-scan.yml/badge.svg?branch=main)](https://github.com/mehdifanai/blood-science-kit/actions/workflows/blood-scan.yml) |
 
