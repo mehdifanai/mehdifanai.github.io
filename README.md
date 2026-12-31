@@ -7,14 +7,33 @@
 Personal portfolio, peer-reviewed research index, and open-source software hub for **Mehdi Fanai, MD**.
 
 - **Live Site:** [mehdifanai.github.io](https://mehdifanai.github.io/)
-- **Blood `v0.9.0` Ecosystem Suite (all `0`-import WASM, MIT, pinned to Blood `0.0.28`):**
-  - [blood-acp](https://github.com/mehdifanai/blood-acp) (`v0.9.0`, `48.7 KiB` br) — ACP v1 SDK with `PathJail` & `TerminalPolicy` sandboxing ([Live](https://blood-acp.pages.dev/))
-  - [blood-a2a](https://github.com/mehdifanai/blood-a2a) (`v0.9.0`, `69.2 KiB` br) — Agent2Agent (A2A `v0.1.0`) SDK & SSE streaming ([Live](https://blood-a2a.pages.dev/))
-  - [blood-fhir](https://github.com/mehdifanai/blood-fhir) (`v0.9.0`, `110.6 KiB` br) — `caps: []` HL7 FHIR R4 validator & HIPAA Safe Harbor engine ([Live](https://blood-fhir.pages.dev/))
-  - [blood-edf](https://github.com/mehdifanai/blood-edf) (`v0.9.0`, `38.6 KiB` br) — `caps: []` EDF/EDF+/BDF-24 parser & Welch PSD engine ([Live](https://blood-edf.pages.dev/))
-  - [blood-lsp](https://github.com/mehdifanai/blood-lsp) (`v0.9.0`, `43.7 KiB` br) — LSP 3.17 framing & UTF-16 ↔ UTF-8 incremental sync ([Live](https://blood-lsp.pages.dev/))
-  - [blood-policy](https://github.com/mehdifanai/blood-policy) (`v0.9.0`, `46.1 KiB` br) — `caps: []` Cedar-style policy-as-code engine & static linter ([Live](https://blood-policy.pages.dev/))
+- **Pure-Blood `0.0.28` Ecosystem (10 Repos · 30 Engines · MIT, all `0`-import browser WASM):**
+  27 zero-capability (`caps: []`) libraries (3 standalone `v0.9.0` engines + 24 suite packages across 4 `v0.1.0` workspaces) and 3 capability-scoped `v0.9.0` protocol SDKs. All compiled `.wasm` modules run client-side with zero host imports.
 - **Profiles:** [GitHub](https://github.com/mehdifanai) · [X (@drmehdifanai)](https://x.com/drmehdifanai) · [Google Scholar](https://scholar.google.com/citations?user=ZflLUcwAAAAJ&hl=en)
+
+## Pure-Blood Ecosystem (10 Repos · 30 Engines)
+
+### Standalone Flagships (`v0.9.0` · 6 Repos)
+
+| Repository | WASM (Brotli) | Capabilities | Summary | Live / Release | Blood Scan |
+| --- | --- | --- | --- | --- | --- |
+| [blood-acp](https://github.com/mehdifanai/blood-acp) | `48.7 KiB` | `caps: [.Stdio]` | ACP v1 SDK with `PathJail` &amp; `TerminalPolicy` sandboxing | [Edge](https://blood-acp.pages.dev/) · [Pages](https://mehdifanai.github.io/blood-acp/) | [![Blood Scan](https://github.com/mehdifanai/blood-acp/actions/workflows/blood-scan.yml/badge.svg?branch=main)](https://github.com/mehdifanai/blood-acp/actions/workflows/blood-scan.yml) |
+| [blood-a2a](https://github.com/mehdifanai/blood-a2a) | `69.2 KiB` | `caps: [.Stdio, .Env]` | Agent2Agent (A2A `v0.1.0`) SDK &amp; SSE streaming | [Edge](https://blood-a2a.pages.dev/) · [Pages](https://mehdifanai.github.io/blood-a2a/) | [![Blood Scan](https://github.com/mehdifanai/blood-a2a/actions/workflows/blood-scan.yml/badge.svg?branch=main)](https://github.com/mehdifanai/blood-a2a/actions/workflows/blood-scan.yml) |
+| [blood-lsp](https://github.com/mehdifanai/blood-lsp) | `43.7 KiB` | `caps: [.Stdio]` | LSP 3.17 framing &amp; UTF-16 ↔ UTF-8 incremental sync | [Edge](https://blood-lsp.pages.dev/) · [Pages](https://mehdifanai.github.io/blood-lsp/) | [![Blood Scan](https://github.com/mehdifanai/blood-lsp/actions/workflows/blood-scan.yml/badge.svg?branch=main)](https://github.com/mehdifanai/blood-lsp/actions/workflows/blood-scan.yml) |
+| [blood-policy](https://github.com/mehdifanai/blood-policy) | `46.1 KiB` | `caps: []` | Cedar-style policy-as-code engine &amp; static linter | [Edge](https://blood-policy.pages.dev/) · [Pages](https://mehdifanai.github.io/blood-policy/) | [![Blood Scan](https://github.com/mehdifanai/blood-policy/actions/workflows/blood-scan.yml/badge.svg?branch=main)](https://github.com/mehdifanai/blood-policy/actions/workflows/blood-scan.yml) |
+| [blood-fhir](https://github.com/mehdifanai/blood-fhir) | `110.6 KiB` | `caps: []` | HL7 FHIR R4 validator &amp; HIPAA Safe Harbor engine | [Edge](https://blood-fhir.pages.dev/) · [Pages](https://mehdifanai.github.io/blood-fhir/) | [![Blood Scan](https://github.com/mehdifanai/blood-fhir/actions/workflows/blood-scan.yml/badge.svg?branch=main)](https://github.com/mehdifanai/blood-fhir/actions/workflows/blood-scan.yml) |
+| [blood-edf](https://github.com/mehdifanai/blood-edf) | `38.6 KiB` | `caps: []` | EDF/EDF+/BDF-24 parser &amp; Welch PSD engine | [Edge](https://blood-edf.pages.dev/) · [Pages](https://mehdifanai.github.io/blood-edf/) | [![Blood Scan](https://github.com/mehdifanai/blood-edf/actions/workflows/blood-scan.yml/badge.svg?branch=main)](https://github.com/mehdifanai/blood-edf/actions/workflows/blood-scan.yml) |
+
+### Multi-Package Workspace Suites (`v0.1.0` · 4 Repos · 24 `caps: []` Packages)
+
+| Repository | WASM (Brotli) | Packages (`caps: []`) | Live / Release | Blood Scan |
+| --- | --- | --- | --- | --- |
+| [blood-agent-suite](https://github.com/mehdifanai/blood-agent-suite) | `125.2 KiB` | `blood_dap`, `blood_agui`, `blood_ucan`, `blood_statechart`, `blood_intoto`, `blood_agent_mesh` | [Studio](https://mehdifanai.github.io/blood-agent-suite/) · [v0.1.0](https://github.com/mehdifanai/blood-agent-suite/releases/tag/v0.1.0) | [![Blood Scan](https://github.com/mehdifanai/blood-agent-suite/actions/workflows/blood-scan.yml/badge.svg?branch=main)](https://github.com/mehdifanai/blood-agent-suite/actions/workflows/blood-scan.yml) |
+| [blood-dev-engines](https://github.com/mehdifanai/blood-dev-engines) | `112.4 KiB` | `blood_dagre`, `blood_gha`, `blood_redos`, `blood_pubgrub`, `blood_wasm_audit`, `blood_doctor` | [Studio](https://mehdifanai.github.io/blood-dev-engines/) · [v0.1.0](https://github.com/mehdifanai/blood-dev-engines/releases/tag/v0.1.0) | [![Blood Scan](https://github.com/mehdifanai/blood-dev-engines/actions/workflows/blood-scan.yml/badge.svg?branch=main)](https://github.com/mehdifanai/blood-dev-engines/actions/workflows/blood-scan.yml) |
+| [blood-biosignals](https://github.com/mehdifanai/blood-biosignals) | `119.9 KiB` | `blood_sdc`, `blood_biostat`, `blood_bids`, `blood_wfdb`, `blood_xdf`, `blood_c3d` | [Studio](https://mehdifanai.github.io/blood-biosignals/) · [v0.1.0](https://github.com/mehdifanai/blood-biosignals/releases/tag/v0.1.0) | [![Blood Scan](https://github.com/mehdifanai/blood-biosignals/actions/workflows/blood-scan.yml/badge.svg?branch=main)](https://github.com/mehdifanai/blood-biosignals/actions/workflows/blood-scan.yml) |
+| [blood-science-kit](https://github.com/mehdifanai/blood-science-kit) | `130.4 KiB` | `blood_mol`, `blood_hgvs`, `blood_cdisc`, `blood_csl`, `blood_mavlink`, `blood_medunits` | [Studio](https://mehdifanai.github.io/blood-science-kit/) · [v0.1.0](https://github.com/mehdifanai/blood-science-kit/releases/tag/v0.1.0) | [![Blood Scan](https://github.com/mehdifanai/blood-science-kit/actions/workflows/blood-scan.yml/badge.svg?branch=main)](https://github.com/mehdifanai/blood-science-kit/actions/workflows/blood-scan.yml) |
+
+*Note: Workspace suite CLI wrappers declare `caps: [.Stdio, .Fs, .Env]` (`.Stdio` for stdin/stdout, `.Fs` for file inputs, and `.Env` solely for `std.os.args()`); all 24 library packages under `pkg/*` and all four WASM bridge modules remain `caps: []`. Signature checks in `blood_ucan`/`blood_intoto` are structural only, `blood_sdc` Laplace noise uses non-CSPRNG SplitMix64, and biomedical/clinical/avionics modules are synthetic, non-diagnostic reference implementations.*
 
 ## Site Preview
 
