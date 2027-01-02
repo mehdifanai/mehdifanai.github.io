@@ -7,11 +7,11 @@
 Personal portfolio, peer-reviewed research index, and open-source software hub for **Mehdi Fanai, MD**.
 
 - **Live Site:** [mehdifanai.github.io](https://mehdifanai.github.io/)
-- **Pure-Blood `0.0.28` Ecosystem (10 Repos · 30 Engines · MIT, all `0`-import browser WASM, HOL Blood Scan Grade A):**
-  27 zero-capability (`caps: []`) libraries (3 standalone `v0.9.1` engines + 24 suite packages across 4 `v0.1.0`–`v0.2.0` workspaces) and 3 capability-scoped `v0.9.1` protocol SDKs. All compiled `.wasm` modules are built fresh from source in CI/Pages/Releases (zero committed binaries) and run client-side with zero host imports.
+- **Pure-Blood `0.0.28` Ecosystem (12 Repos · 42 Engines · MIT, all `0`-import browser WASM, HOL Blood Scan Grade A):**
+  39 zero-capability (`caps: []`) libraries (3 standalone `v0.9.1` engines + 36 suite packages across 6 `v0.1.0`–`v0.2.0` workspaces) and 3 capability-scoped `v0.9.1` protocol SDKs. All compiled `.wasm` modules are built fresh from source in CI/Pages/Releases (zero committed binaries) and run client-side with zero host imports.
 - **Profiles:** [GitHub](https://github.com/mehdifanai) · [X (@drmehdifanai)](https://x.com/drmehdifanai) · [Google Scholar](https://scholar.google.com/citations?user=ZflLUcwAAAAJ&hl=en)
 
-## Pure-Blood Ecosystem (10 Repos · 30 Engines)
+## Pure-Blood Ecosystem (12 Repos · 42 Engines)
 
 ### Standalone Flagships (`v0.9.1` · 6 Repos · HOL Grade A)
 
@@ -24,7 +24,7 @@ Personal portfolio, peer-reviewed research index, and open-source software hub f
 | [blood-fhir](https://github.com/mehdifanai/blood-fhir) | `110.6 KiB` | `caps: []` | HL7 FHIR R4 validator & HIPAA Safe Harbor engine | [Edge](https://blood-fhir.pages.dev/) · [Pages](https://mehdifanai.github.io/blood-fhir/) | [![Blood Scan](https://github.com/mehdifanai/blood-fhir/actions/workflows/blood-scan.yml/badge.svg?branch=main)](https://github.com/mehdifanai/blood-fhir/actions/workflows/blood-scan.yml) |
 | [blood-edf](https://github.com/mehdifanai/blood-edf) | `38.6 KiB` | `caps: []` | EDF/EDF+/BDF-24 parser & Welch PSD engine | [Edge](https://blood-edf.pages.dev/) · [Pages](https://mehdifanai.github.io/blood-edf/) | [![Blood Scan](https://github.com/mehdifanai/blood-edf/actions/workflows/blood-scan.yml/badge.svg?branch=main)](https://github.com/mehdifanai/blood-edf/actions/workflows/blood-scan.yml) |
 
-### Multi-Package Workspace Suites (`v0.1.0`–`v0.2.0` · 4 Repos · 24 `caps: []` Packages · HOL Grade A)
+### Multi-Package Workspace Suites (`v0.1.0`–`v0.2.0` · 6 Repos · 36 `caps: []` Packages · HOL Grade A)
 
 | Repository | WASM (Brotli) | Packages (`caps: []`) | Live / Release | Blood Scan |
 | --- | --- | --- | --- | --- |
@@ -32,8 +32,10 @@ Personal portfolio, peer-reviewed research index, and open-source software hub f
 | [blood-dev-engines](https://github.com/mehdifanai/blood-dev-engines) | `114.1 KiB` | `blood_dagre`, `blood_gha`, `blood_redos`, `blood_pubgrub`, `blood_wasm_audit`, `blood_doctor` | [Edge](https://blood-dev-engines.pages.dev/) · [Pages](https://mehdifanai.github.io/blood-dev-engines/) · [v0.1.2](https://github.com/mehdifanai/blood-dev-engines/releases/tag/v0.1.2) | [![Blood Scan](https://github.com/mehdifanai/blood-dev-engines/actions/workflows/blood-scan.yml/badge.svg?branch=main)](https://github.com/mehdifanai/blood-dev-engines/actions/workflows/blood-scan.yml) |
 | [blood-biosignals](https://github.com/mehdifanai/blood-biosignals) | `119.9 KiB` | `blood_sdc`, `blood_biostat`, `blood_bids`, `blood_wfdb`, `blood_xdf`, `blood_c3d` | [Edge](https://blood-biosignals.pages.dev/) · [Pages](https://mehdifanai.github.io/blood-biosignals/) · [v0.1.0](https://github.com/mehdifanai/blood-biosignals/releases/tag/v0.1.0) | [![Blood Scan](https://github.com/mehdifanai/blood-biosignals/actions/workflows/blood-scan.yml/badge.svg?branch=main)](https://github.com/mehdifanai/blood-biosignals/actions/workflows/blood-scan.yml) |
 | [blood-science-kit](https://github.com/mehdifanai/blood-science-kit) | `130.4 KiB` | `blood_mol`, `blood_hgvs`, `blood_cdisc`, `blood_csl`, `blood_mavlink`, `blood_medunits` | [Edge](https://blood-science-kit.pages.dev/) · [Pages](https://mehdifanai.github.io/blood-science-kit/) · [v0.1.0](https://github.com/mehdifanai/blood-science-kit/releases/tag/v0.1.0) | [![Blood Scan](https://github.com/mehdifanai/blood-science-kit/actions/workflows/blood-scan.yml/badge.svg?branch=main)](https://github.com/mehdifanai/blood-science-kit/actions/workflows/blood-scan.yml) |
+| [blood-formal-specs](https://github.com/mehdifanai/blood-formal-specs) | `125.6 KiB` | `blood_datalog`, `blood_petri`, `blood_jmespath`, `blood_openfeature`, `blood_cvss4`, `blood_oscal` | [Edge](https://blood-formal-specs.pages.dev/) · [Pages](https://mehdifanai.github.io/blood-formal-specs/) · [v0.1.0](https://github.com/mehdifanai/blood-formal-specs/releases/tag/v0.1.0) | [![Blood Scan](https://github.com/mehdifanai/blood-formal-specs/actions/workflows/blood-scan.yml/badge.svg?branch=main)](https://github.com/mehdifanai/blood-formal-specs/actions/workflows/blood-scan.yml) |
+| [blood-clinical-neuro](https://github.com/mehdifanai/blood-clinical-neuro) | `84.9 KiB` | `blood_nifti`, `blood_hl7v2`, `blood_tremor`, `blood_calib`, `blood_pkpd`, `blood_seqqc` | [Edge](https://blood-clinical-neuro.pages.dev/) · [Pages](https://mehdifanai.github.io/blood-clinical-neuro/) · [v0.1.0](https://github.com/mehdifanai/blood-clinical-neuro/releases/tag/v0.1.0) | [![Blood Scan](https://github.com/mehdifanai/blood-clinical-neuro/actions/workflows/blood-scan.yml/badge.svg?branch=main)](https://github.com/mehdifanai/blood-clinical-neuro/actions/workflows/blood-scan.yml) |
 
-*Note: Workspace suite CLI wrappers declare `caps: [.Stdio, .Fs, .Env]` (`.Stdio` for stdin/stdout, `.Fs` for file inputs, and `.Env` solely for `std.os.args()`); all 24 library packages under `pkg/*` and all four WASM bridge modules remain `caps: []`. `blood-agent-suite` `v0.2.0` adds opt-in pure-Blood RFC 8032 Ed25519 verifiers via pre-alpha/unaudited `std.crypto`, while default `StructuralSigCap` and `StructuralLogCap` checks remain structural-only. `blood_sdc` Laplace noise uses non-CSPRNG SplitMix64, and biomedical/clinical/avionics modules are synthetic, non-diagnostic reference implementations.*
+*Note: Workspace suite CLI wrappers declare `caps: [.Stdio, .Fs, .Env]` (`.Stdio` for stdin/stdout, `.Fs` for file inputs, and `.Env` solely for `std.os.args()`); all 36 library packages under `pkg/*` and all six WASM bridge modules remain `caps: []`. `blood-agent-suite` `v0.2.0` adds opt-in pure-Blood RFC 8032 Ed25519 verifiers via pre-alpha/unaudited `std.crypto`, while default `StructuralSigCap` and `StructuralLogCap` checks remain structural-only. `blood_sdc` Laplace noise uses non-CSPRNG SplitMix64, `blood-formal-specs` is strictly defensive/compliance tooling, and biomedical/clinical/neuro/avionics modules are 100% synthetic, non-diagnostic reference implementations.*
 
 ## Site Preview
 

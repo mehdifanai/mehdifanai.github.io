@@ -38,7 +38,7 @@
 
     <section class="block" aria-labelledby="oss-heading">
       <h2 id="oss-heading">Open-Source Software</h2>
-      <p class="section-lead">Pure-Blood (<code>v0.0.28</code>) ecosystem spanning <strong>10 repositories</strong> and <strong>30 engines</strong> — 27 zero-capability (<code>caps: []</code>) libraries and 3 capability-scoped protocol SDKs, all compiling to <code>0</code>-import browser WebAssembly (fresh CI/Pages builds, zero committed binaries, HOL Blood Scan Grade A, MIT) — alongside mobile clinical audio tooling.</p>
+      <p class="section-lead">Pure-Blood (<code>v0.0.28</code>) ecosystem spanning <strong>12 repositories</strong> and <strong>42 engines</strong> — 39 zero-capability (<code>caps: []</code>) libraries and 3 capability-scoped protocol SDKs, all compiling to <code>0</code>-import browser WebAssembly (fresh CI/Pages builds, zero committed binaries, HOL Blood Scan Grade A, MIT) — alongside mobile clinical audio tooling.</p>
 
       <section class="subsection" aria-labelledby="blood-flagships-heading">
         <div class="subsection-heading">
@@ -97,9 +97,9 @@
       <section class="subsection" aria-labelledby="blood-suites-heading">
         <div class="subsection-heading">
           <h3 id="blood-suites-heading">Multi-Package Workspace Suites</h3>
-          <span class="subsection-meta">v0.1.0–v0.2.0 · 4 repos · 24 caps: [] packages · HOL Grade A</span>
+          <span class="subsection-meta">v0.1.0–v0.2.0 · 6 repos · 36 caps: [] packages · HOL Grade A</span>
         </div>
-        <p class="sub-lead">All 24 library packages declare <code>caps: []</code> with zero native C FFI and randomized <code>pkg/verify</code> property tests. Each studio compiles a combined <code>0</code>-import WebAssembly module directly from source in CI; native CLI wrappers declare <code>caps: [.Stdio, .Fs, .Env]</code> (<code>.Stdio</code> for stdin/stdout, <code>.Fs</code> for file inputs, and <code>.Env</code> solely for <code>std.os.args()</code>).</p>
+        <p class="sub-lead">All 36 library packages declare <code>caps: []</code> with zero native C FFI and randomized <code>pkg/verify</code> property tests. Each studio compiles a combined <code>0</code>-import WebAssembly module directly from source in CI; native CLI wrappers declare <code>caps: [.Stdio, .Fs, .Env]</code> (<code>.Stdio</code> for stdin/stdout, <code>.Fs</code> for file inputs, and <code>.Env</code> solely for <code>std.os.args()</code>).</p>
         <ul class="list">
           <li>
             <div class="item-head">
@@ -164,6 +164,38 @@
               <li>blood_medunits</li>
             </ul>
             <p class="item-links"><a href="https://blood-science-kit.pages.dev/" target="_blank" rel="noopener" aria-label="blood-science-kit Cloudflare Edge Studio">Cloudflare Edge</a> · <a href="https://mehdifanai.github.io/blood-science-kit/" target="_blank" rel="noopener" aria-label="blood-science-kit GitHub Pages Studio">GitHub Pages</a> · <a href="https://github.com/mehdifanai/blood-science-kit/releases/tag/v0.1.0" target="_blank" rel="noopener" aria-label="blood-science-kit v0.1.0 Release">v0.1.0 Release</a> · <a href="https://github.com/mehdifanai/blood-science-kit/actions/workflows/blood-scan.yml" target="_blank" rel="noopener" aria-label="blood-science-kit Blood Scan workflow">Blood Scan</a></p>
+          </li>
+          <li>
+            <div class="item-head">
+              <a href="https://github.com/mehdifanai/blood-formal-specs" target="_blank" rel="noopener">blood-formal-specs v0.1.0</a>
+              <span class="tag">6 pkgs · 125.6 KiB br WASM · 0 imports · MIT</span>
+            </div>
+            <p>Defensive formal verification, query, feature-flag, and compliance engines: stratified semi-naive Datalog (range-restricted, negative-cycle rejection, conservative truncation), Petri net reachability/deadlock analysis with parallel-arc merging, JMESPath query evaluation, OpenFeature deterministic evaluation, CVSS v3.1/v4.0 MacroVector scoring, and OSCAL v1.1.2 SSP/assessment auditing. Defensive compliance only; zero offensive tooling.</p>
+            <ul class="pkg-chips" aria-label="Packages in blood-formal-specs">
+              <li>blood_datalog</li>
+              <li>blood_petri</li>
+              <li>blood_jmespath</li>
+              <li>blood_openfeature</li>
+              <li>blood_cvss4</li>
+              <li>blood_oscal</li>
+            </ul>
+            <p class="item-links"><a href="https://blood-formal-specs.pages.dev/" target="_blank" rel="noopener" aria-label="blood-formal-specs Cloudflare Edge Studio">Cloudflare Edge</a> · <a href="https://mehdifanai.github.io/blood-formal-specs/" target="_blank" rel="noopener" aria-label="blood-formal-specs GitHub Pages Studio">GitHub Pages</a> · <a href="https://github.com/mehdifanai/blood-formal-specs/releases/tag/v0.1.0" target="_blank" rel="noopener" aria-label="blood-formal-specs v0.1.0 Release">v0.1.0 Release</a> · <a href="https://github.com/mehdifanai/blood-formal-specs/actions/workflows/blood-scan.yml" target="_blank" rel="noopener" aria-label="blood-formal-specs Blood Scan workflow">Blood Scan</a></p>
+          </li>
+          <li>
+            <div class="item-head">
+              <a href="https://github.com/mehdifanai/blood-clinical-neuro" target="_blank" rel="noopener">blood-clinical-neuro v0.1.0</a>
+              <span class="tag">6 pkgs · 84.9 KiB br WASM · 0 imports · MIT</span>
+            </div>
+            <p>Synthetic clinical, neuroimaging, and neurology reference engines: NIfTI-1 header/qform/sform validation, HL7v2 parser with strict per-segment Safe-Harbor field allowlists and invalid-segment-code redaction, rotation-invariant 3-axis Welch tremor PSD &amp; freezing-of-gait index, calibration/conformal evaluation, 1/2-compartment PK/PD simulation, and VCF/FASTQ QC with checked HWE math. Educational only — 100% synthetic, non-diagnostic.</p>
+            <ul class="pkg-chips" aria-label="Packages in blood-clinical-neuro">
+              <li>blood_nifti</li>
+              <li>blood_hl7v2</li>
+              <li>blood_tremor</li>
+              <li>blood_calib</li>
+              <li>blood_pkpd</li>
+              <li>blood_seqqc</li>
+            </ul>
+            <p class="item-links"><a href="https://blood-clinical-neuro.pages.dev/" target="_blank" rel="noopener" aria-label="blood-clinical-neuro Cloudflare Edge Studio">Cloudflare Edge</a> · <a href="https://mehdifanai.github.io/blood-clinical-neuro/" target="_blank" rel="noopener" aria-label="blood-clinical-neuro GitHub Pages Studio">GitHub Pages</a> · <a href="https://github.com/mehdifanai/blood-clinical-neuro/releases/tag/v0.1.0" target="_blank" rel="noopener" aria-label="blood-clinical-neuro v0.1.0 Release">v0.1.0 Release</a> · <a href="https://github.com/mehdifanai/blood-clinical-neuro/actions/workflows/blood-scan.yml" target="_blank" rel="noopener" aria-label="blood-clinical-neuro Blood Scan workflow">Blood Scan</a></p>
           </li>
         </ul>
       </section>
